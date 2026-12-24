@@ -31,7 +31,14 @@ Independent and experimental projects
 [link-safety-checker](https://github.com/ChrisDT207/link-safety-checker.git)  | 
 [file-converter](https://github.com/ChrisDT207/file-converter.git)  |
 [minecraft-server-hoster](https://github.com/ChrisDT207/minecraft-server-hoster.git)  |
-[qr-generator](https://github.com/ChrisDT207/qr-generator.git)
+[qr-generator](https://github.com/ChrisDT207/qr-generator.git)  |
+[OSINT-digital-footprint](https://github.com/ChrisDT207/OSINT-digital-footprint.git)  |
+[KCL-File-converter](https://github.com/ChrisDT207/kcl-file-converter.git)  |
+[CRM-Customer-Relationship-Management-System](https://github.com/ChrisDT207/CRM-Customer-Relationship-Management-System.git)  |
+[fruit-fly-project](https://github.com/ChrisDT207/fruit-fly-project.git)  |
+[ERP-System](https://github.com/ChrisDT207/ERP-System.git)  |
+[Security-Monitoring-and-Incident-Management-Platform](https://github.com/ChrisDT207/Security-Monitoring-and-Incident-Management-Platform.git)  |
+[Project-Management-and-Team-Collaboration-Platform](https://github.com/ChrisDT207/Project-Management-and-Team-Collaboration-Platform.git)  
 
 ### In progress
 
