@@ -60,7 +60,7 @@ belgium-campus/
 ├── <a href="https://github.com/ChrisDT207/Projects/tree/main/Belgium-Campus/Fifa2026_Database">fifa-2026-db</a>          SQL   World Cup database
 ├── <a href="https://github.com/ChrisDT207/Projects/tree/main/Belgium-Campus/FitForge_Wellness">fitforge</a>              C#    Wellness reward eligibility app
 ├── <a href="https://github.com/ChrisDT207/Projects/tree/main/Personal-Projects/Leuven%20Collect%20app">leuven-collect</a>        TS    Built for Hackthewaste 2026
-└── <a href="https://github.com/ChrisDT207/Projects/tree/main/Belgium-Campus/Accessibility%20Project_WPR">ecolearn</a>              HTML  Accessibility project on the environment
+└── <a href="https://github.com/ChrisDT207/Projects/tree/main/Belgium-Campus/Accessibility%20Project_WPR">ecolearn</a>              HTML  Accessible environmental site
 </pre>
 
 ### `~/projects$ ls practice`
