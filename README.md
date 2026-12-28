@@ -1,4 +1,4 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg"><img width="100%" src="assets/terminal-light.svg" alt="29 projects in 7 folders"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg"><img width="100%" src="assets/terminal-light.svg" alt="30 projects in 7 folders"></picture>
 
 Everything I've built, from university coursework to full business systems. Click any name to open it.
 
@@ -34,6 +34,7 @@ desktop-tools/
 ├── <a href="https://github.com/ChrisDT207/minecraft-server-hoster">mc-forgedesk</a>          TS    Minecraft hosting, no port forwarding
 ├── <a href="https://github.com/ChrisDT207/file-converter">file-converter</a>        C#    Batch convert, merge and split files
 ├── <a href="https://github.com/ChrisDT207/kcl-file-converter">kcl-converter</a>         C#    Zoo KCL models to STEP files
+├── <a href="https://github.com/ChrisDT207/script-storage">script-runner</a>         C#    Stores and runs your scripts in a click
 └── <a href="https://github.com/ChrisDT207/qr-generator">qr-generator</a>          Py    QR codes for links, Wi-Fi and contacts
 </pre>
 
